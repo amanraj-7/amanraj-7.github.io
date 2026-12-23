@@ -7,7 +7,7 @@ category: lab research
 img: https://upload.wikimedia.org/wikipedia/commons/thumb/b/b4/KeepCup_Brew_Cork_Reusable_Coffee_Cup.jpg/960px-KeepCup_Brew_Cork_Reusable_Coffee_Cup.jpg
 ---
 
-**CESEM Lab** · Arizona State University · Led by [Dr. Dwarakanath Ravikumar](https://search.asu.edu/profile/1869256)
+**Circular Economy, Sustainable Energy and Materials (CESEM) Lab** · Arizona State University · Led by [Dr. Dwarakanath Ravikumar](https://search.asu.edu/profile/1869256)
 
 <div class="row mt-3">
   <div class="col-sm mt-3 mt-md-0">

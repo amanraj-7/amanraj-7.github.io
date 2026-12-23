@@ -19,7 +19,8 @@ latest_posts:
   scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
   limit: 3 # leave blank to include all the blog posts
 ---
-I am a PhD student at [Arizona State University](https://www.asu.edu/)'s [School of Sustainable Engineering and the Built Environment](https://ssebe.engineering.asu.edu/), working in the [CESEM Lab](https://scholar.google.com/citations?user=LV3kAbYAAAAJ&hl=en&oi=ao) with [Dr. Dwarakanath Ravikumar](https://search.asu.edu/profile/1869256).
+
+I am a PhD student at [Arizona State University](https://www.asu.edu/)'s [School of Sustainable Engineering and the Built Environment](https://ssebe.engineering.asu.edu/), working in the [Circular Economy, Sustainable Energy and Materials (CESEM) Lab](https://scholar.google.com/citations?user=LV3kAbYAAAAJ&hl=en&oi=ao) with [Dr. Dwarakanath Ravikumar](https://search.asu.edu/profile/1869256).
 
 I hold an MS in Sustainable Systems from [Rochester Institute of Technology](https://www.rit.edu/), where I studied lithium-ion battery remanufacturing with [Dr. Callie Babbitt](https://scholar.google.com/citations?hl=en&user=oZyg9b4AAAAJ&view_op=list_works&sortby=pubdate); a MS in Public Policy from the [Tata Institute of Social Sciences, Mumbai](https://tiss.ac.in/), supervised by [Dr. Chandrashekhar Vishwanath Joglekar](https://tiss.ac.in/view/9/employee/chandrashekhar-joglekar/); and a BTech in Electronics and Communication Engineering from [VIT](https://vit.ac.in/).
 

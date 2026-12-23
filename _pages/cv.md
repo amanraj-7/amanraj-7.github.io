@@ -23,6 +23,7 @@ sitemap: false
     >
 
     <title>CV | Aman Raj</title>
+
   </head>
 
   <body>
@@ -38,5 +39,6 @@ sitemap: false
         Aman Raj’s CV
       </a>…
     </p>
+
   </body>
 </html>
