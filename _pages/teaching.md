@@ -4,7 +4,7 @@ permalink: /teaching/
 title: teaching
 description: Teaching and guest lectures at Arizona State University
 nav: true
-nav_order: 6
+nav_order: 7
 ---
 
 #### Earth Systems Engineering and Management (CEE/CNE 400)
